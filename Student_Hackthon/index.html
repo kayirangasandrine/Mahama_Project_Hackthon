@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>My JS Practice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- =============================================
+       SECTION 1: TEAM FORM
+  ============================================= -->
+
+  <h1>HACKATHON 2026</h1>
+  <h2>Team Form</h2>
+
+  <!-- Input 1: Team Name — already done for you -->
+  <div class="field">
+    <input type="text" id="teamName" placeholder="Team name" />
+    <p class="error" id="teamNameError">Please enter your team name.</p>
+  </div>
+
+  <!-- TODO 1: Add a div with class="field". Inside it, add a number input with id="teamMembers"
+       and placeholder="Number of members". Below the input, add a <p> with class="error"
+       and id="teamMembersError" that says: Please enter the number of members.
+       <div class="field">
+         <input type="number" id="teamMembers" placeholder="Number of members" />
+         <p class="error" id="teamMembersError">Please enter the number of members.</p>
+       </div>
+  -->
+
+
+  <!-- TODO 2: Add a div with class="field". Inside it, add a text input with id="favCourse"
+       and placeholder="Favorite course". Below the input, add a <p> with class="error"
+       and id="favCourseError" that says: Please enter your favorite course.
+       <div class="field">
+         <input type="text" id="favCourse" placeholder="Favorite course" />
+         <p class="error" id="favCourseError">Please enter your favorite course.</p>
+       </div>
+  -->
+
+
+  <button onclick="submitForm()">Submit</button>
+
+  <div class="output" id="formOutput">Your team info will appear here...</div>
+
+
+  <!-- =============================================
+       SECTION 2: CALCULATOR
+  ============================================= -->
+
+  <hr />
+
+  <h2>Calculator</h2>
+
+  <!-- Input 1: First number — already done for you -->
+  <div class="field">
+    <input type="number" id="num1" placeholder="First number" />
+    <p class="error" id="num1Error">Please enter the first number.</p>
+  </div>
+
+  <!-- TODO 3: Add a div with class="field". Inside it, add a number input with id="num2"
+       and placeholder="Second number". Below the input, add a <p> with class="error"
+       and id="num2Error" that says: Please enter the second number.
+  -->
+
+
+
+
+  <!-- + button is already done for you -->
+  <button onclick="calculate('+')">+</button>
+
+  <!-- TODO 4: Add two more buttons. The first should call calculate('-') and show the label -.
+       The second should call calculate('*') and show the label *.
+       <button onclick="calculate('-')">-</button>
+       <button onclick="calculate('*')">*</button>
+  -->
+
+
+
+
+  <!-- BONUS TODO 15 (extra point): Add one more button that calls calculate('/') and shows
+       the label /. Then finish the divide parts in script.js (BONUS TODO 15 continues there).
+  -->
+
+
+
+  <!-- BONUS TODO 16 (extra point): Add a button that calls clearAll() and shows the label Clear.
+       Then write the clearAll function in script.js (BONUS TODO 16 continues there).
+  -->
+
+
+  <div class="output" id="calcOutput">Your result will appear here...</div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
